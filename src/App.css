@@ -1,0 +1,260 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  min-height: 100vh;
+  padding: 40px;
+}
+
+/* MAIN CONTAINER */
+
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: auto;
+  background: rgba(255,255,255,0.15);
+  backdrop-filter: blur(12px);
+  border-radius: 25px;
+  padding: 35px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+/* TITLE */
+
+h1 {
+  text-align: center;
+  color: white;
+  margin-bottom: 30px;
+  font-size: 42px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+/* TOP BUTTONS */
+
+.top-buttons {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.dark-btn,
+.logout-btn {
+  padding: 12px 22px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.dark-btn {
+  background: #111827;
+  color: white;
+}
+
+.logout-btn {
+  background: #ef4444;
+  color: white;
+}
+
+.dark-btn:hover,
+.logout-btn:hover {
+  transform: scale(1.05);
+}
+
+/* FORM */
+
+form {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px,1fr));
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+input {
+  padding: 14px;
+  border: none;
+  border-radius: 12px;
+  font-size: 16px;
+  outline: none;
+}
+
+button {
+  padding: 14px;
+  border: none;
+  border-radius: 12px;
+  background: #667eea;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  background: #5568d8;
+}
+
+/* SEARCH */
+
+.search-box {
+  width: 100%;
+  padding: 15px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  font-size: 16px;
+}
+
+/* COUNT */
+
+.student-count {
+  color: white;
+  font-size: 20px;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+/* STUDENT CARD */
+
+.student-card {
+  background: rgba(255,255,255,0.18);
+  backdrop-filter: blur(10px);
+  padding: 25px;
+  border-radius: 18px;
+  margin-bottom: 20px;
+  border-left: 6px solid #fff;
+  transition: 0.3s;
+}
+
+.student-card:hover {
+  transform: translateY(-5px);
+}
+
+.student-card h2 {
+  color: white;
+  margin-bottom: 10px;
+  font-size: 32px;
+}
+
+.student-card p {
+  color: #f3f4f6;
+  margin: 8px 0;
+  font-size: 18px;
+}
+
+/* BUTTONS */
+
+.delete-btn {
+  background: #ef4444;
+  margin-left: 10px;
+}
+
+.delete-btn:hover {
+  background: #dc2626;
+}
+
+/* SUCCESS MESSAGE */
+
+.success-message {
+  background: #10b981;
+  color: white;
+  padding: 15px;
+  border-radius: 12px;
+  text-align: center;
+  margin-bottom: 20px;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+/* SPINNER */
+
+.spinner {
+  width: 70px;
+  height: 70px;
+  border: 7px solid rgba(255,255,255,0.3);
+  border-top: 7px solid white;
+  border-radius: 50%;
+  margin: 40px auto;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+/* PAGINATION */
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 30px;
+}
+
+.pagination button {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+}
+
+/* DARK MODE */
+
+.dark {
+  background: #111827;
+}
+
+.dark .student-card {
+  background: #1f2937;
+}
+
+.dark input {
+  background: #374151;
+  color: white;
+}
+
+.dark .search-box {
+  background: #374151;
+  color: white;
+}
+
+/* LOGIN PAGE */
+
+.login-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.login-box {
+  width: 400px;
+  background: rgba(255,255,255,0.15);
+  backdrop-filter: blur(12px);
+  padding: 40px;
+  border-radius: 25px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+.login-box h1 {
+  margin-bottom: 25px;
+  font-size: 36px;
+}
+
+.login-box input {
+  width: 100%;
+  margin-bottom: 20px;
+}
+
+.login-hint {
+  color: white;
+  margin-top: 15px;
+  text-align: center;
+}
