@@ -12,11 +12,11 @@ function App() {
   const [students, setStudents] = useState([]);
   const [search, setSearch] = useState("");
   const [message, setMessage] = useState("");
-  const [loading, setLoading] = useState(false);
+  const [loading, setLoading] = useState(false);//
   const [darkMode, setDarkMode] = useState(false);
   const [currentPage, setCurrentPage] = useState(1);
 
-  const studentsPerPage = 3;
+  const studentsPerPage = 4;
 
   const [form, setForm] = useState({
     name: "",
